@@ -1,9 +1,9 @@
 import cv2
 
-from detector import TomatoStemDetector
-from vision import draw_stems
+from src.detector import TomatoStemDetector
+from src.vision import draw_stems
 
-MODEL_PATH = "../models/best.pt"
+MODEL_PATH = "models/best.pt"
 
 
 def process_frame(detector, frame):
